@@ -1,0 +1,10 @@
+{
+  "name": "Audio a Texto - Transcriptor",
+  "description": "Herramienta para transcribir grabaciones de voz en vivo y archivos de audio a texto usando IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
